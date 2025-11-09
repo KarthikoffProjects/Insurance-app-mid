@@ -1,0 +1,102 @@
+/* Global smooth transitions */
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Background */
+body {
+  background: linear-gradient(to bottom right, #f2f7ff, #e0ecff);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Title */
+.motor-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #003f88;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px rgba(0, 63, 136, 0.1);
+}
+
+/* Card Design */
+.motor-card {
+  border-radius: 18px;
+  padding: 2rem;
+  background: white;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.motor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Plan Card */
+.plan-card {
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background: #ffffff;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.plan-card:hover {
+  border-color: #0d6efd;
+  transform: scale(1.03);
+}
+
+/* Selected plan highlight */
+.selected-plan {
+  border: 3px solid #198754 !important;
+  background: #e6fff1;
+}
+
+/* Continue Button */
+.motor-btn {
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  background: linear-gradient(to right, #198754, #28a745);
+  color: white;
+  border: none;
+}
+
+.motor-btn:hover {
+  background: linear-gradient(to right, #157347, #1e8e3e);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(25, 135, 84, 0.3);
+}
+
+/* Back Button */
+.back-btn {
+  background-color: transparent;
+  border: 2px solid #6c757d;
+  color: #6c757d;
+  font-weight: 600;
+}
+
+.back-btn:hover {
+  background-color: #6c757d;
+  color: white;
+}
+
+/* Labels */
+label {
+  font-weight: 500;
+  color: #333;
+}
+
+/* Checkbox T&C */
+.form-check-label {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Step Headings */
+.step-title {
+  color: #003f88;
+  font-weight: 600;
+  font-size: 1.1rem;
+}

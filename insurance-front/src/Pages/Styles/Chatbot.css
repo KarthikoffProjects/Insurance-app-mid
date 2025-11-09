@@ -1,0 +1,149 @@
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  font-family: Arial, sans-serif;
+}
+
+.chatbot-toggle {
+  background: darkcyan;
+  color: white;
+  border-radius: 50%;
+  padding: 12px 15px;
+  cursor: pointer;
+  font-size: 15px;
+  font-style: italic;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+.chatbot-box {
+  width: 320px;
+  max-height: 500px;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.chatbot-header {
+  background: #000;
+  color: white;
+  padding: 10px 15px;
+  text-align: center;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chatbot-header select {
+  border-radius: 6px;
+  border: none;
+  padding: 4px 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.chatbot-body {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.chat-msg {
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 80%;
+}
+
+.chat-msg.user {
+  align-self: flex-end;
+  background: #e9f5ff;
+  color: #0d6efd;
+}
+
+.chat-msg.bot {
+  align-self: flex-start;
+  background: #f1f1f1;
+  color: #333;
+}
+
+.chatbot-input {
+  display: flex;
+  gap: 6px;
+  padding: 8px;
+  border-top: 1px solid #ddd;
+}
+
+.chatbot-input input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.chatbot-input button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.chatbot-input button:hover {
+  background: #0a58ca;
+}
+
+.quick-replies {
+  margin: 8px 0;
+}
+
+.quick-replies button {
+  margin-right: 6px;
+  margin-bottom: 6px;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background: #f0f8ff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.quick-replies button:hover {
+  background: #cfe2ff;
+}
+
+/* Responsive styles */
+@media (max-width: 480px) {
+  .chatbot-box {
+    width: 90vw;
+    max-height: 70vh;
+    font-size: 12px;
+  }
+
+  .chatbot-header {
+    font-size: 14px;
+  }
+
+  .chatbot-input input, .chatbot-input button {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+
+  .quick-replies button {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+}

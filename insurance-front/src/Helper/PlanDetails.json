@@ -1,0 +1,50 @@
+[
+  {
+    "plan": "Economic",
+    "coverage": "Basic",
+    "premium": "₹5,000",
+    "benefits": [
+      "Accident Coverage up to ₹1,00,000",
+      "Emergency Medical Assistance (up to ₹50,000)",
+      "Lost Baggage Coverage up to ₹20,000",
+      "24/7 Support Service",
+      "Trip Delay Compensation",
+      "Hospitalization Coverage (up to ₹1,00,000)"
+    ],
+    "eligibility": "Available for individuals under 60 years of age"
+  },
+  {
+    "plan": "Premium",
+    "coverage": "Comprehensive",
+    "premium": "₹15,000",
+    "benefits": [
+      "Accident & Natural Disaster Coverage up to ₹5,00,000",
+      "Trip Cancellation Coverage (up to ₹1,50,000)",
+      "Medical Evacuation Coverage",
+      "Baggage Delay Compensation up to ₹50,000",
+      "24/7 Concierge & Support Service",
+      "Trip Interruption Coverage (up to ₹1,00,000)",
+      "Lost Passport Assistance",
+      "Emergency Cash Advance"
+    ],
+    "eligibility": "Available for individuals under 70 years of age, and families"
+  },
+  {
+    "plan": "Ultra Premium",
+    "coverage": "Exclusive",
+    "premium": "₹25,000",
+    "benefits": [
+      "Complete Global Coverage",
+      "Trip Cancellation & Interruption Coverage (up to ₹10,00,000)",
+      "Luxury Hotel Stay Coverage",
+      "Personalized Travel Assistance",
+      "Free Airport Lounge Access",
+      "VIP Support with Dedicated Agents",
+      "Medical Evacuation and Repatriation",
+      "Emergency Medical Assistance (unlimited)",
+      "Loss of Checked-In Baggage Coverage up to ₹1,00,000",
+      "Exclusive Travel Concierge Services"
+    ],
+    "eligibility": "Available for individuals, families, and senior citizens"
+  }
+]
